@@ -1,0 +1,36 @@
+# Nature-inspired, accessible style for CUMCM figures.
+# Original local fallback; not an official Nature journal template.
+figure.figsize: 3.54, 2.65
+figure.facecolor: white
+axes.facecolor: white
+font.family: sans-serif
+font.sans-serif: Microsoft YaHei, SimHei, Arial, Helvetica, DejaVu Sans
+mathtext.fontset: dejavusans
+font.size: 8
+axes.labelsize: 8
+axes.titlesize: 8
+xtick.labelsize: 7
+ytick.labelsize: 7
+legend.fontsize: 7
+axes.linewidth: 0.6
+lines.linewidth: 1.1
+lines.markersize: 3.5
+patch.linewidth: 0.6
+xtick.direction: out
+ytick.direction: out
+xtick.major.width: 0.6
+ytick.major.width: 0.6
+xtick.minor.width: 0.4
+ytick.minor.width: 0.4
+axes.spines.top: False
+axes.spines.right: False
+axes.grid: False
+legend.frameon: False
+axes.prop_cycle: cycler('color', ['0072B2', 'E69F00', '009E73', 'CC79A7', '56B4E9', 'D55E00', 'F0E442', '000000'])
+pdf.fonttype: 42
+ps.fonttype: 42
+svg.fonttype: none
+savefig.dpi: 450
+savefig.bbox: tight
+savefig.pad_inches: 0.03
+savefig.facecolor: white

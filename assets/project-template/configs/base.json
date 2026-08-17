@@ -1,0 +1,9 @@
+{
+  "seed": 2026,
+  "target": null,
+  "time_column": null,
+  "evaluation": {
+    "split_strategy": "TODO",
+    "primary_metric": "TODO"
+  }
+}

@@ -1,0 +1,4 @@
+interface:
+  display_name: "Mathematical Modeling"
+  short_description: "Reproducible competition models and figures"
+  default_prompt: "Use $math-modeling to solve this mathematical-modeling problem with the appropriate workflow, reproducible validation, and publication-quality figures."

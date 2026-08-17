@@ -1,0 +1,36 @@
+[build-system]
+requires = ["setuptools>=69"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "modeling-solution"
+version = "0.1.0"
+description = "Reproducible mathematical-modeling solution"
+requires-python = ">=3.10"
+dependencies = [
+  "matplotlib>=3.8",
+  "numpy>=1.26",
+  "pandas>=2.1",
+  "scikit-learn>=1.4",
+  "seaborn>=0.13"
+]
+
+[project.optional-dependencies]
+dev = ["pytest>=8", "ruff>=0.6"]
+optimization = ["scipy>=1.12", "networkx>=3.2", "pulp>=2.8"]
+excel = ["openpyxl>=3.1", "xlrd>=2.0"]
+parquet = ["pyarrow>=15"]
+
+[project.scripts]
+math-model = "modeling_solution.pipeline:main"
+
+[tool.setuptools.packages.find]
+where = ["src"]
+
+[tool.pytest.ini_options]
+pythonpath = ["src"]
+testpaths = ["tests"]
+
+[tool.ruff]
+line-length = 100
+target-version = "py310"
